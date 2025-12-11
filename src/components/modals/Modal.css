@@ -1,0 +1,74 @@
+/* Modal.css - ADD THESE STYLES */
+.success-message {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.success-icon {
+  font-size: 4rem;
+  margin-bottom: 20px;
+  color: #4caf50;
+}
+
+.success-message h4 {
+  color: #1a237e;
+  margin-bottom: 10px;
+}
+
+.success-message p {
+  color: #666;
+  margin: 5px 0;
+}
+
+.spinner-small {
+  display: inline-block;
+  width: 16px;
+  height: 16px;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  border-radius: 50%;
+  border-top-color: white;
+  animation: spin 1s ease-in-out infinite;
+  margin-right: 8px;
+  vertical-align: middle;
+}
+
+/* Form validation styles */
+input:invalid, select:invalid {
+  border-color: #ff9800;
+}
+
+input:valid, select:valid {
+  border-color: #4caf50;
+}
+
+/* Required field asterisk */
+label[required]::after {
+  content: " *";
+  color: #f44336;
+}
+
+/* Improve form spacing */
+.modal-form .form-group:last-child {
+  margin-bottom: 10px;
+}
+
+/* Loading state for inputs */
+input:disabled, 
+select:disabled, 
+textarea:disabled,
+button:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+/* Responsive improvements */
+@media (max-width: 600px) {
+  .modal-content {
+    width: 95%;
+    margin: 10px;
+  }
+  
+  .form-row {
+    grid-template-columns: 1fr !important;
+  }
+}

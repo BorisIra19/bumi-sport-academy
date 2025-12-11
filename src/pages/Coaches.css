@@ -1,0 +1,127 @@
+/* Coaches.css */
+.coaches-container {
+  padding: 20px;
+}
+
+.coaches-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.coaches-header h2 {
+  color: #1a237e;
+  margin: 0;
+}
+
+.header-actions {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+.search-input {
+  padding: 10px 15px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  width: 250px;
+  font-size: 1rem;
+}
+
+.add-coach-btn {
+  padding: 10px 20px;
+  background: linear-gradient(135deg, #4caf50, #2e7d32);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.coaches-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 25px;
+}
+
+.coach-card {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  border: 1px solid #e0e0e0;
+}
+
+.coach-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.coach-avatar {
+  width: 60px;
+  height: 60px;
+  background: linear-gradient(135deg, #3949ab, #1a237e);
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-right: 15px;
+}
+
+.coach-info h3 {
+  margin: 0 0 5px 0;
+  color: #333;
+}
+
+.sport-badge {
+  background: #e3f2fd;
+  color: #1976d2;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.coach-details p {
+  margin: 10px 0;
+  color: #666;
+  font-size: 0.95rem;
+}
+
+.coach-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.coach-actions button {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: 500;
+  flex: 1;
+}
+
+.btn-view {
+  background: #2196f3;
+  color: white;
+}
+
+.btn-edit {
+  background: #ff9800;
+  color: white;
+}
+
+.btn-delete {
+  background: #f44336;
+  color: white;
+}
